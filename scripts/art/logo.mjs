@@ -24,8 +24,8 @@ const width = Math.ceil(rows[0].length / 2) * 2;
 const padded = rows.map((r) => r.padEnd(width, '.'));
 
 const out = process.argv[2] ?? '.';
-// The regular logo in yellow; a dated special's in its own colour (Halloween: orange)
-for (const [file, [r, g, b]] of [['flummox-logo.png', [255, 255, 0]], ['flummox-logo-halloween.png', [255, 136, 0]]]) {
+// The regular logo in yellow; a dated special's in its own colour (Halloween: orange, Christmas: red)
+for (const [file, [r, g, b]] of [['flummox-logo.png', [255, 255, 0]], ['flummox-logo-halloween.png', [255, 136, 0]], ['flummox-logo-christmas.png', [255, 51, 51]]]) {
   const png = new PNG({ width, height: 9 });
   padded.forEach((row, y) => [...row].forEach((ch, x) => {
     const i = (y * width + x) * 4;

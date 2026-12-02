@@ -29,6 +29,15 @@ const WITCH_HAT = [
   '.........pppppppppp.........',
   '..pppppppppppppppppppppppp..',
 ];
+// Christmas: a red Santa hat flopping to one side, its white fur trim and bobble in cells of their own.
+const SANTA_HAT = [
+  '..........rrrrrrrrr......ww.',
+  '.......rrrrrrrrrrrrrrrr.wwww',
+  '.....rrrrrrrrrrrrrrrrrrr.ww.',
+  '...wwwwwwwwwwwwwwwwwwwwww...',
+  '...wwwwwwwwwwwwwwwwwwwwww...',
+  '....wwwwwwwwwwwwwwwwwwww....',
+];
 const BODY = [
   '..bbbbbbb.rrr..rrr.bbbbbbb..',
   '.bbbbbbbb.rrrrrrrr.bbbbbbbb.',
@@ -97,6 +106,13 @@ const PUMPKIN = [
   '.oooo.', 'o.oo.o', 'oooooo', 'o....o', 'oo..oo', '.oooo.',
   '.WWWW.', 'WWWWWW', '.WWWW.', '..WWW.', '..WWW.', '..WWW.',
 ];
+// Christmas: a present held up in his hand, red with a green ribbon and a yellow bow.
+const PRESENT = [
+  '......', '......', '......', '......', '......', '......',
+  '.y..y.', '.yyyy.', '..yy..',
+  'rrggrr', 'rrggrr', 'rrggrr', 'rrggrr', 'rrggrr', 'rrggrr',
+  '.WWWW.', 'WWWWWW', '.WWWW.', '..WWW.', '..WWW.', '..WWW.',
+];
 const SLEEVE = ['.bbbbb', 'bbbbbb', 'bbbbbb'];
 const withHand = (rows, hand) => rows.map((row, y) => row.slice(0, 26) + (y < 21 ? hand[y] : SLEEVE[y - 21]));
 
@@ -135,7 +151,7 @@ write(path.join(out, 'felix-flummoxed.png'), withHand(flummoxed, OPEN_HAND), 'y'
 write(path.join(out, 'felix-narrow.png'), happy, 'y', 1);
 write(path.join(out, 'felix-narrow-flummoxed.png'), flummoxed, 'y', 1);
 // Costumes for the dated specials (src/content/specials): felix-COSTUME.png and so on.
-const costumes = { halloween: { hat: WITCH_HAT, hand: PUMPKIN } };
+const costumes = { halloween: { hat: WITCH_HAT, hand: PUMPKIN }, christmas: { hat: SANTA_HAT, hand: PRESENT } };
 for (const [name, { hat, hand }] of Object.entries(costumes)) {
   write(path.join(out, `felix-${name}.png`), withHand(happyFace(hat), hand), 'y', 1);
   write(path.join(out, `felix-${name}-flummoxed.png`), withHand(flummoxedFace(hat), OPEN_HAND), 'y', 1);

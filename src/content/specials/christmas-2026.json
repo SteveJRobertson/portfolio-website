@@ -1,0 +1,178 @@
+{
+  "from": "2026-12-02",
+  "until": "2026-12-31",
+  "costume": "christmas",
+  "copy": [
+    {
+      "find": "PLAY FLUMMOX! p152",
+      "replace": "CHRISTMAS FLUMMOX! QUIZ p152"
+    },
+    {
+      "find": "{white}Play Flummox!",
+      "replace": "{magenta}NEW{/} {white}Christmas Flummox!"
+    }
+  ],
+  "quiz": {
+    "edition": "Christmas 2026",
+    "title": "CHRISTMAS SPECIAL",
+    "greeting": "Merry Christmas! Pull up a chair for my festive questions. Press red to begin.",
+    "checkpoints": [
+      3,
+      6,
+      9
+    ],
+    "share": "I scored {score}/12 on Christmas Flummox!, the festive Teletext quiz on STEEVEFAX page 152. Can you flummox Felix?",
+    "verdicts": [
+      {
+        "min": 12,
+        "text": "Felix is utterly FLUMMOXED! A perfect Christmas."
+      },
+      {
+        "min": 9,
+        "text": "Felix is impressed. Top of the tree."
+      },
+      {
+        "min": 5,
+        "text": "Not bad. Felix has had worse presents."
+      },
+      {
+        "min": 0,
+        "text": "Bah, humbug! Felix is not flummoxed in the slightest."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Which country gives London the Trafalgar Square Christmas tree every year?",
+        "answers": [
+          "Sweden",
+          "Norway",
+          "Denmark",
+          "Finland"
+        ],
+        "correct": 1,
+        "quip": "Right! A thank-you from Oslo, every year since 1947."
+      },
+      {
+        "question": "In Home Alone, where are the McCallisters flying to when they leave Kevin behind?",
+        "answers": [
+          "London",
+          "Rome",
+          "Florida",
+          "Paris"
+        ],
+        "correct": 3,
+        "quip": "Correct! Kevin gets the house, and the Wet Bandits, all to himself."
+      },
+      {
+        "question": "In The Twelve Days of Christmas, how many geese are a-laying?",
+        "answers": [
+          "Seven",
+          "Five",
+          "Six",
+          "Eight"
+        ],
+        "correct": 2,
+        "quip": "Spot on! Plus five gold rings. Ba-dum-pum-pum."
+      },
+      {
+        "question": "Which song kept Wham!'s Last Christmas off number one in 1984?",
+        "answers": [
+          "Careless Whisper",
+          "Two Tribes",
+          "Do They Know It's Christmas?",
+          "Relax"
+        ],
+        "correct": 2,
+        "quip": "Right! George Michael sang on that one too, so he didn't mind."
+      },
+      {
+        "question": "Which 1988 film has a Christmas Eve siege at Nakatomi Plaza?",
+        "answers": [
+          "Die Hard",
+          "Lethal Weapon",
+          "Gremlins",
+          "Scrooged"
+        ],
+        "correct": 0,
+        "quip": "Yippee-ki-yay! And yes, it IS a Christmas film."
+      },
+      {
+        "question": "Who sang Walking in the Air in the 1982 film The Snowman?",
+        "answers": [
+          "Peter Auty",
+          "Aled Jones",
+          "Michael Crawford",
+          "Bonnie Langford"
+        ],
+        "correct": 0,
+        "quip": "Correct! Aled Jones had the hit single, but Peter Auty sang it in the film."
+      },
+      {
+        "question": "Which sitcom's 1996 Christmas special, watched by 24 million, made its stars millionaires?",
+        "answers": [
+          "Blackadder",
+          "The Vicar of Dibley",
+          "Only Fools and Horses",
+          "Men Behaving Badly"
+        ],
+        "correct": 2,
+        "quip": "Lovely jubbly! The Trotters found a priceless watch in their lock-up."
+      },
+      {
+        "question": "Who played Scrooge in The Muppet Christmas Carol (1992)?",
+        "answers": [
+          "Albert Finney",
+          "Patrick Stewart",
+          "Alastair Sim",
+          "Michael Caine"
+        ],
+        "correct": 3,
+        "quip": "Yes! He played it dead straight, Muppets and all."
+      },
+      {
+        "question": "In A Christmas Carol, which ghost visits Scrooge first?",
+        "answers": [
+          "Christmas Past",
+          "Jacob Marley",
+          "Christmas Present",
+          "Christmas Yet to Come"
+        ],
+        "correct": 1,
+        "quip": "Right! Dead as a door-nail, and dragging his chains."
+      },
+      {
+        "question": "Which king gave the first royal Christmas broadcast, in 1932?",
+        "answers": [
+          "George V",
+          "Edward VIII",
+          "George VI",
+          "Edward VII"
+        ],
+        "correct": 0,
+        "quip": "Correct! On the radio, with words by Rudyard Kipling."
+      },
+      {
+        "question": "Christmas crackers were invented in the 1840s by a London what?",
+        "answers": [
+          "Toymaker",
+          "Sweet maker",
+          "Baker",
+          "Fireworks maker"
+        ],
+        "correct": 1,
+        "quip": "Yes! Tom Smith wrapped his sweets in paper, then added the bang."
+      },
+      {
+        "question": "What does the Met Office need to see to call it a white Christmas?",
+        "answers": [
+          "1cm of snow lying",
+          "Snow by noon",
+          "Snow in London",
+          "One snowflake falling"
+        ],
+        "correct": 3,
+        "quip": "Spot on! A single flake, anywhere in the UK on the day, counts."
+      }
+    ]
+  }
+}
