@@ -5,8 +5,8 @@ A special, such as Halloween, is a dated file in `src/content/specials/`. It swi
 ## What a special can change
 
 - **Flummox! questions**: its own set of 12, in the same shape as `quiz.json`, with a new `edition` so it keeps its own best score. Without a `quiz`, the regular questions stay.
-- **Felix's costume**: a name from `scripts/art/felix.mjs` (`halloween`: a witch's hat and a jack-o'-lantern). Portrait screens have no room for his hand, so they show the hat only.
-- **Colours**: a costume can also recolour page 152 (`COSTUME_COLOURS` in `src/content/flummox/quiz.ts`). Halloween's adds orange and purple, which real Teletext never had: an orange logo (`flummox-logo-halloween.png`, from `scripts/art/logo.mjs`), purple lines, purple speech, orange highlights and a green title. The answer colours and the "Press red" bars never change, so they match the remote's keys. Pages can't use `{orange}` or `{purple}`: the validator keeps them to Teletext's eight colours.
+- **Felix's costume**: a name from `scripts/art/felix.mjs` (`halloween`: a witch's hat and a jack-o'-lantern; `christmas`: a Santa hat and a present). Portrait screens have no room for his hand, so they show the hat only.
+- **Colours**: a costume can also recolour page 152 (`COSTUME_COLOURS` in `src/content/flummox/quiz.ts`). Halloween's adds orange and purple, which real Teletext never had: an orange logo (`flummox-logo-halloween.png`, from `scripts/art/logo.mjs`), purple lines, purple speech, orange highlights and a green title. The answer colours and the "Press red" bars never change, so they match the remote's keys. Pages can't use `{orange}` or `{purple}`: the validator keeps them to Teletext's eight colours. Christmas's needs no extra colours: a red logo (`flummox-logo-christmas.png`), green lines and question bar, red speech, a white title and yellow highlights.
 - **Copy**: small changes to the pages, each a `find` and a `replace` in any page's text, such as the promo bar on pages 100, 200 and 400.
 
 The rest of the site (About, Career, Projects, Skills, the colours) stays as it is, so the portfolio reads the same to anyone who lands on it.
@@ -48,4 +48,4 @@ Copy `halloween-2026.json` to `halloween-2027.json`, change the dates and `editi
 
 ## Weekly question sets
 
-A special can be just a new set of questions: no `costume` and no `copy`, only `from`, `until` and `quiz`. November 2026 runs one a week, Sunday to Saturday, each with its own `edition` so best scores start fresh: `bonfire-night-2026`, `games-week-2026`, `telly-week-2026`, `online-week-2026` and `st-andrews-2026` (to Sat 5 Dec). Between specials the regular `quiz.json` questions come back. With no copy changes, a set's `share.png` is the same as `public/share.png`, so copy it in.
+A special can be just a new set of questions: no `costume` and no `copy`, only `from`, `until` and `quiz`. November 2026 runs one a week, Sunday to Saturday, each with its own `edition` so best scores start fresh: `bonfire-night-2026`, `games-week-2026`, `telly-week-2026`, `online-week-2026` and `st-andrews-2026` (cut short to Tue 1 Dec, when `christmas-2026` takes over until 31 Dec; the regular questions return on 1 Jan). Between specials the regular `quiz.json` questions come back. With no copy changes, a set's `share.png` is the same as `public/share.png`, so copy it in.

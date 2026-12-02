@@ -30,9 +30,11 @@ const FELIX_FLUMMOXED_ALT = 'Felix Flummox, the quizmaster, cross-eyed and open-
 /** What Felix wears for a dated special (src/content/specials), added to his description. */
 const COSTUME_ALT: Record<string, string> = {
   halloween: "Today his quiff is under a witch's hat, and he's holding up a jack-o'-lantern.",
+  christmas: "Today he's wearing a Santa hat and holding up a present.",
 };
 const COSTUME_FLUMMOXED_ALT: Record<string, string> = {
   halloween: "He's wearing a witch's hat.",
+  christmas: "He's wearing a Santa hat.",
 };
 
 /**
@@ -57,6 +59,8 @@ interface Colours {
 const COLOURS: Colours = { logo: 'flummox-logo', rule: 'red', title: 'magenta', accent: 'yellow', speech: 'blue', choiceBar: 'blue' };
 const COSTUME_COLOURS: Record<string, Colours> = {
   halloween: { logo: 'flummox-logo-halloween', rule: 'purple', title: 'green', accent: 'orange', speech: 'purple', choiceBar: 'purple' },
+  // Christmas keeps to real Teletext's colours: a red logo and speech, green lines and question bar, a white title
+  christmas: { logo: 'flummox-logo-christmas', rule: 'green', title: 'white', accent: 'yellow', speech: 'red', choiceBar: 'green' },
 };
 
 /** Felix's pictures and their descriptions, in a costume or not, and the colours that go with them. */

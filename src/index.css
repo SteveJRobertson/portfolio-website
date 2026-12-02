@@ -88,6 +88,8 @@ html, body {
 .bg-purple  { background-color: #7a2acc; color: #ffffff; }
 .bg-white.c-purple { color: #6a1fc0; }
 .bg-white.c-orange { color: #b04a00; }
+/* Christmas speech: the brighter --tt-red would fail AA on white */
+.bg-white.c-red { color: #cc0000; }
 
 /* Block graphics backgrounds: the same colours as the foreground, so a picture's cells blend */
 .m-bg-red     { background-color: var(--tt-red); }
